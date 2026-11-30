@@ -16,5 +16,4 @@ Building on Task 1, this project trains and evaluates two regression models—**
 - **Captures Non-Linear Health Curves:** Healthcare spending (`Spending_USD`) and `Life_Expectancy` follow a curved, diminishing-returns pattern rather than a straight line. Linear Regression forces a flat linear fit, whereas Random Forest's ensemble of 100 decision trees adapts to non-linear curves.
 - **Models Country-Specific Interactions:** Random Forest captures complex interactions between `Country`, `Year`, and `Spending_USD` (such as Japan achieving higher longevity at lower per-capita spending than the USA).
 # SWYNEX-Machine-Learning-Model
-![Actual vs Predicted Life Expectancy](model_comparison.png)
 # SWYNEX-Machine-Learning-Model
